@@ -1,0 +1,11 @@
+[providers]
+node = true
+
+[phases.setup]
+nixPkgs = ["nodejs", "npm"]
+
+[phases.install]
+cmds = ["cd backend_engine && npm install"]
+
+[start]
+cmd = "node app.js"
